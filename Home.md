@@ -8,4 +8,4 @@ Welcome to the NeedToNetwork wiki!
 + [Routes](routes)
 + [Sample State](sample-state)
 + [Component Hierarchy](component-hierarchy)
-+ [Wireframes](wireFrames)
++ [Wire Frames](wireFrames)
