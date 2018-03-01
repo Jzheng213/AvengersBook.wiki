@@ -40,7 +40,7 @@
 
 * SearchIndexContainer
   * SearchIndex
-    *SearchIndexItem
+    * SearchIndexItem
 
 ## Messaging
 
