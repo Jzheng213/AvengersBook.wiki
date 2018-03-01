@@ -10,3 +10,5 @@
 | gender | string | |
 | profile_pic_url | string | |
 | cover_photo_url | string | |
+| password_digest | string | not null |
+| session_token | string | not null |
