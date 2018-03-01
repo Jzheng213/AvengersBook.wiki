@@ -12,4 +12,4 @@
 * NewUserFormContainer
   * NewUserForm
 
-[[image/login.png]]
+![](https://github.com/Jzheng213/NeedToNetwork/blob/master/image/login.png)
