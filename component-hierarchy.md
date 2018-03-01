@@ -32,6 +32,18 @@
 
 ## Likes
 
+* LikesIndexContainer
+  * LikesIndex
+    * LikesIndexItem
+
 ## Search
 
+* SearchIndexContainer
+  * SearchIndex
+    *SearchIndexItem
+
 ## Messaging
+
+* MessagingIndexContainer
+  * MessagingIndex
+    * MessagingIndexItem
