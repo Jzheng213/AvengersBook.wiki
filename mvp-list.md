@@ -3,13 +3,13 @@
 2. Production README
 3. Hosting on Heroku
 
-#Core Features
+# Core Features
 1. Profiles
 2. Friending
 3. Comments/posting on each others' walls
 4. News Feed
 
-#Bonus Features
+# Bonus Features
 1. Notifications
 2. Likes
 3. Comments on comment
