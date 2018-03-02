@@ -25,7 +25,7 @@
 | created_at | datetime | not null|
 | updated_at | datetime | not null |
 
-##Comments
+## Comments
 | column name | data type | details |
 |---|---|---|
 |id | integer | not null, primary key |
@@ -35,7 +35,7 @@
 | created_at | datetime | not null|
 | updated_at | datetime | not null |
 
-##Likes
+## Likes
 | column name | data type | details |
 |---|---|---|
 |id | integer | not null, primary key |
@@ -45,7 +45,7 @@
 | created_at | datetime | not null|
 | updated_at | datetime | not null |
 
-##Friends
+## Friends
 | column name | data type | details |
 |---|---|---|
 |id | integer | not null, primary key |
