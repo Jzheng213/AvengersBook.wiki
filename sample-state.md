@@ -1,3 +1,4 @@
+```javascript
 {
   entities: {
     posts: {
@@ -67,3 +68,4 @@
     friend_request_ids: [503]
   }
 }
+```
