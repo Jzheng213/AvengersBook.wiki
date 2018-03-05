@@ -51,3 +51,9 @@
 * MessagingIndexContainer
   * MessagingIndex
     * MessagingIndexItem
+
+## Trending News
+
+* NewsIndexContainer
+  * NewsIndex
+    * NewsIndexItem
