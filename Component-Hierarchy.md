@@ -21,7 +21,7 @@
     * PostIndextItem
   * PostFormContainer
     * PostForm
-
+[[https://github.com/Jzheng213/NeedToNetwork/blob/master/image/profile.png]]
 ## News Feed
 
 * PostIndexContainer
@@ -29,7 +29,7 @@
     * PostIndextItem
   * PostFormContainer
     * PostForm
-
+[[https://github.com/Jzheng213/NeedToNetwork/blob/master/image/news_feed.png]]
 ## Likes
 
 * LikesIndexContainer
