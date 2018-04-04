@@ -29,6 +29,7 @@
 | column name | data type | details |
 |---|---|---|
 |id | integer | not null, primary key |
+|body | string | not null |
 | author_id | integer | not null, indexed, foreign key User |
 | post_id | integer | not null, indexed, foreign key Post |
 | parent_comment_id | integer | indexed, foreign key Comment |
